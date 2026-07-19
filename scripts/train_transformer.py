@@ -18,6 +18,7 @@ sys.path.insert(0, str(PROJECT_ROOT / "src"))
 
 from emotion_classifier.config import configure_d_local_caches, set_reproducible_seed
 from emotion_classifier.data import load_processed_splits
+from emotion_classifier.evaluation import model_size_megabytes
 from emotion_classifier.labels import ID_TO_LABEL, LABEL_TO_ID
 
 
@@ -83,7 +84,7 @@ def main() -> None:
         per_device_eval_batch_size=args.batch_size * 2,
         num_train_epochs=args.epochs,
         weight_decay=0.01,
-        evaluation_strategy="epoch",
+        eval_strategy="epoch",
         save_strategy="epoch",
         load_best_model_at_end=True,
         metric_for_best_model="macro_f1",
@@ -115,6 +116,7 @@ def main() -> None:
         "label_to_id": LABEL_TO_ID,
         "id_to_label": ID_TO_LABEL,
         "test_metrics": test_metrics,
+        "model_size_mib": model_size_megabytes(trainer.model),
     }
     (artifact_dir / "model_metadata.json").write_text(
         json.dumps(metadata, indent=2), encoding="utf-8"

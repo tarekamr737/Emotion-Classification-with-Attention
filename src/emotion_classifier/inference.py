@@ -122,6 +122,7 @@ class TransformerPredictor:
         return Prediction(
             emotion=ID_TO_LABEL[top_index],
             confidence=probabilities[ID_TO_LABEL[top_index]],
+            probabilities=probabilities,
             input_was_truncated=input_was_truncated,
             sequence_was_truncated=token_count > self.max_length - 2,
         )

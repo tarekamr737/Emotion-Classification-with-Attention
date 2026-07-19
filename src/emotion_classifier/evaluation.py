@@ -100,3 +100,31 @@ def benchmark_sequence_inference(
         "runs": float(runs),
         "milliseconds_per_example": round(1_000 * elapsed / (runs * input_ids.size(0)), 3),
     }
+
+
+@torch.inference_mode()
+def benchmark_transformer_inference(
+    model: torch.nn.Module,
+    encoded_inputs: dict[str, torch.Tensor],
+    *,
+    runs: int = 100,
+) -> dict[str, float]:
+    """Benchmark a batch of tokenized transformer inputs after a short warm-up."""
+
+    model.eval()
+    for _ in range(10):
+        model(**encoded_inputs)
+    device = next(model.parameters()).device
+    if device.type == "cuda":
+        torch.cuda.synchronize(device)
+    started = time.perf_counter()
+    for _ in range(runs):
+        model(**encoded_inputs)
+    if device.type == "cuda":
+        torch.cuda.synchronize(device)
+    elapsed = time.perf_counter() - started
+    batch_size = next(iter(encoded_inputs.values())).size(0)
+    return {
+        "runs": float(runs),
+        "milliseconds_per_example": round(1_000 * elapsed / (runs * batch_size), 3),
+    }

@@ -5,7 +5,20 @@ maxUploadSize = 20
 [theme]
 base = "light"
 primaryColor = "#3525CD"
-backgroundColor = "#F8F9FF"
-secondaryBackgroundColor = "#E5EEFF"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F8FF"
 textColor = "#0B1C30"
-font = "sans serif"
+borderColor = "#D5DCEF"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+baseFontSize = 16
+baseRadius = "small"
+buttonRadius = "small"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#FCFCFF"
+secondaryBackgroundColor = "#F0F2FF"
+textColor = "#0B1C30"
+borderColor = "#BEC9E5"
