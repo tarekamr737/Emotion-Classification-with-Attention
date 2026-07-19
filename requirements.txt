@@ -1,0 +1,16 @@
+# CPU builds are sufficient for development. Install a CUDA-specific torch build only
+# when an NVIDIA GPU and matching drivers are available.
+torch>=2.2,<3
+transformers>=4.45,<5
+datasets>=3.0,<4
+accelerate>=0.34,<2
+streamlit>=1.40,<2
+scikit-learn>=1.4,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+pyarrow>=16,<20
+tqdm>=4.66,<5
+pytest>=8,<9
+ruff>=0.8,<1

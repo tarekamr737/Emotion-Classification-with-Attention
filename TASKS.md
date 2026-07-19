@@ -2,32 +2,32 @@
 
 ## 1. Setup
 
-* [ ] Create project structure.
-* [ ] Install PyTorch, Transformers, Datasets, Streamlit, scikit-learn, pandas, and visualization libraries.
-* [ ] Configure reproducible seeds and device detection.
+* [x] Create project structure.
+* [x] Install PyTorch, Transformers, Datasets, Streamlit, scikit-learn, pandas, and visualization libraries.
+* [x] Configure reproducible seeds and device detection.
 
 ## 2. Data Pipeline
 
-* [ ] Load the GoEmotions dataset from HuggingFace.
-* [ ] Map raw labels into: joy, sadness, anger, fear, surprise, and disgust.
-* [ ] Remove unsupported or ambiguous samples.
-* [ ] Explore class distribution, text lengths, duplicates, and missing values.
-* [ ] Create stratified train, validation, and test splits.
+* [x] Load the GoEmotions dataset from HuggingFace.
+* [x] Map raw labels into: joy, sadness, anger, fear, surprise, and disgust.
+* [x] Remove unsupported or ambiguous samples.
+* [x] Explore class distribution, text lengths, duplicates, and missing values.
+* [x] Create stratified train, validation, and test splits.
 
 ## 3. Preprocessing
 
-* [ ] Clean text while preserving emotion-related punctuation.
-* [ ] Build vocabulary and tokenize text for sequence models.
-* [ ] Pad or truncate sequences to a fixed length.
+* [x] Clean text while preserving emotion-related punctuation.
+* [x] Build vocabulary and tokenize text for sequence models.
+* [x] Pad or truncate sequences to a fixed length.
 * [ ] Load GloVe or FastText embeddings.
 * [ ] Build the pretrained embedding matrix.
 
 ## 4. Custom Models
 
-* [ ] Implement LSTM classifier.
-* [ ] Implement GRU classifier.
-* [ ] Implement BiLSTM with Attention.
-* [ ] Add early stopping, checkpoints, and learning-rate scheduling.
+* [x] Implement LSTM classifier.
+* [x] Implement GRU classifier.
+* [x] Implement BiLSTM with Attention.
+* [x] Add early stopping, checkpoints, and learning-rate scheduling.
 * [ ] Train and tune all custom models.
 
 ## 5. Transformer
@@ -46,9 +46,9 @@
 
 ## 7. Explainability
 
-* [ ] Extract BiLSTM attention weights.
+* [x] Extract BiLSTM attention weights.
 * [ ] Create token-level attention heatmaps.
-* [ ] Verify token and attention-weight alignment.
+* [x] Verify token and attention-weight alignment.
 * [ ] Display explanations with a clear disclaimer that attention is an interpretation aid.
 
 ## 8. Streamlit App
@@ -76,6 +76,6 @@
 
 * [ ] Test preprocessing, label mapping, inference, and visualization.
 * [ ] Test empty, long, ambiguous, and unsupported inputs.
-* [ ] Create `requirements.txt`, `README.md`, and usage instructions.
+* [x] Create `requirements.txt`, `README.md`, and usage instructions.
 * [ ] Export trained models, tokenizer, label mapping, and evaluation artifacts.
 * [ ] Verify the complete end-to-end Streamlit workflow before final submission.

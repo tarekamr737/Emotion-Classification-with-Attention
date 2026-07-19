@@ -1,0 +1,25 @@
+# Python and local environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data, models, and caches (all intentionally live on D: in this workspace)
+.cache/
+data/
+artifacts/
+checkpoints/
+*.pt
+*.bin
+*.safetensors
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
