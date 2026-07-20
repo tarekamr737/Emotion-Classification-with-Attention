@@ -7,17 +7,6 @@
 
 A reproducible six-class emotion-classification project using GoEmotions. It compares LSTM, GRU, BiLSTM with additive attention, and a fine-tuned DistilBERT model, then exposes the validated artifacts through Streamlit.
 
-## Storage policy
-
-All project-owned work stays under this repository on `D:`:
-
-- `.venv` holds the Python environment.
-- `.cache` holds pip, Hugging Face, and temporary files.
-- `data` holds processed GoEmotions splits.
-- `checkpoints` holds resumable training states.
-- `artifacts` holds deployable models and evaluation output.
-
-The cache setup is handled by `emotion_classifier.config.configure_d_local_caches()` in Python and by [`scripts/install_on_d.ps1`](scripts/install_on_d.ps1) during installation. Do not relocate these directories to `C:`.
 
 ## Setup
 
