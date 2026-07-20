@@ -1,5 +1,10 @@
 # Emotion Classification with Attention
 
+<img width="1920" height="1080" alt="Screenshot 2026-07-20 020426" src="https://github.com/user-attachments/assets/7628d311-e80d-4151-ab81-38d2817b206b" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-07-20 020450" src="https://github.com/user-attachments/assets/74c0b1bb-0fa3-4fe7-9e26-b96935006bda" />
+
+
 A reproducible six-class emotion-classification project using GoEmotions. It compares LSTM, GRU, BiLSTM with additive attention, and a fine-tuned DistilBERT model, then exposes the validated artifacts through Streamlit.
 
 ## Storage policy
